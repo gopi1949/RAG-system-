@@ -1,0 +1,26 @@
+# Core
+Pillow
+python-dotenv
+numpy
+
+# OCR & Document Processing
+paddlepaddle
+paddleocr>=2.7.0
+pymupdf
+
+# Layout & Reading Order
+transformers>=4.30.0
+torch>=2.0.0
+
+# LLM Integration
+langchain>=0.2.16
+langchain-anthropic>=0.1.23
+langchain-community>=0.2.16
+langchain-core>=0.2.40
+
+# Vector Database & Embeddings
+pinecone>=5.0.0
+sentence-transformers>=2.2.0
+
+# CLI
+click>=8.1.0
